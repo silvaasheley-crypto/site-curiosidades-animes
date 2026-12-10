@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlueLock</title>
+    <style>
+        header {
+            background-color: #183C63;
+            color: #FFFFFF;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            border: 5px solid #1070cf;
+            padding: 16px;
+        }
+
+        main {
+            background-color: #FFFFFF;
+            color: #183d63;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 16px;
+        }
+
+        article {
+            display: flex;
+            margin-bottom: 24px;
+            align-items: center;
+        }
+
+        img {
+            width: 80px;
+            height: 80px;
+            margin-right: 16px;
+        }
+
+        .artigo-autor {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Curiosidades Sobre Bluelock ;3</h1>
+        <p>Vou compartilhar conhecimentos sobre tecnologia e programação</p>
+    </header>
+
+    <main>
+        <!-- Primeiro Post -->
+        <article>
+            <div>
+                <h2>Curiosidade 1 - Isagi foi inspirado em um jogador real 👀 </h2>
+                <p class="artigo-autor">Por: João Vitor</p>
+                <p>O criador Muneyuki Kaneshiro revelou que Yoichi Isagi foi inspirado em Filippo Inzaghi, ex-atacante italiano conhecido por seu posicionamento e capacidade de encontrar oportunidades de gol. Isso ajuda a entender por que a inteligência espacial e a leitura de jogo são tão importantes para Isagi.</p>
+                <button>❤️ <span>0</span></button>
+                <button>👍 <span>0</span></button>
+            </div>
+        </article>
+
+        <!-- Segundo Post -->
+        <article>
+            <div>
+                <h2>Curiosidade 2 - Blue Lock mistura futebol com elementos de mangás de batalha</h2>
+                <p class="artigo-autor">Por: João Vitor</p>
+                <p>Kaneshiro queria criar uma obra que misturasse futebol com a tensão psicológica de histórias de sobrevivência. Já o ilustrador Yusuke Nomura utiliza auras, expressões exageradas e movimentos dramáticos para transformar partidas em verdadeiras batalhas entre personagens. Entre as inspirações citadas estão Kaiji, Naruto e Hunter x Hunter.</p>
+                <button>❤️ <span>0</span></button>
+                <button>👍 <span>0</span></button>
+            </div>
+        </article>
+    </main>
+
+    <script>
+        const botoes = document.querySelectorAll("button");
+
+        botoes.forEach(function (botao) {
+            let curtiu = false;
+
+            botao.addEventListener("click", botaoClicado);
+
+            function botaoClicado() {
+                if (curtiu === false) {
+                    let texto = botao.querySelector("span");
+                    texto.textContent++;
+                    curtiu = true;
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Curiosidade sobre mais animes !!</h1>
+        <p>agora não será só eu (joao), a Ashy também irá compartilhar curiosidades nesse site sobre outros animes!</p>
+    </header>
+
+    <main>
+        <!-- Post 1 -->
+        <article>
+            <div>
+                <h2>Curiosidade número 1 sobre: Dragon Ball - Goku foi inspirado em uma lenda chinesa </h2>
+                <p class="artigo-autor">Por: Asheley Leticia (ashy)</p>
+                <p>Goku foi inspirado em Sun Wukong, o Rei Macaco, protagonista da obra chinesa Jornada ao Oeste. A influência aparece no bastão mágico, na cauda, na nuvem voadora e até na personalidade aventureira. Originalmente, Toriyama chegou a considerar fazer Goku literalmente um macaco.</p>
+                <button>❤️ <span>0</span></button>
+                <button>👍 <span>0</span></button>
+            </div>
+        </article>
+
+        <!-- Post 2 -->
+        <article>
+            <div>
+                <h2>Curiosidade número 2 - Vegeta quase não continuou na história </h2>
+                <p class="artigo-autor">Por: Asheley Leticia (ashy)</p>
+                <p>Vegeta foi introduzido inicialmente como um antagonista. Entretanto, o personagem ficou tão popular entre os leitores que Toriyama decidiu mantê-lo na história. Isso mostra como a recepção do público influenciou diretamente o desenvolvimento de personagens importantes.</p>
+                <button>❤️ <span>0</span></button>
+                <button>👍 <span>0</span></button>
+            </div>
+        </article>
+
+        <!-- Post 3 -->
+        <article>
+            <div>
+                <h2>Curiosidade número 3 - A transformação Super Saiyajin foi criada para facilitar o trabalho do autor</h2>
+                <p class="artigo-autor">Por: Asheley Leticia (ashy)</p>
+                <p>A transformação foi pensada, entre outras razões, para representar visualmente o aumento de poder e diminuir o trabalho de colorir os cabelos de Goku no mangá. Como o mangá era publicado em preto e branco, deixar o cabelo branco nas páginas permitia economizar tempo e facilitar a produção.</p>
+                <button>❤️ <span>0</span></button>
+                <button>👍 <span>0</span></button>
+            </div>
+        </article>
+
+        <!-- Botão Flutuante de Tema -->
+        <button class="btn-tema-escuro">🌒</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
+
+
